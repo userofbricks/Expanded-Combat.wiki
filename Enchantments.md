@@ -1,3 +1,7 @@
 - Knockback Resistance can be applied to gauntlets and just as it is named resists knockback. this is not compatible with knockback.
-- Agility can be applied to gauntlets, chestplates, leggings, and boots giving a different effect based on the type of item. this ranges from attack speed to jump boost and dodging.
+- Agility can be applied to gauntlets, chestplates, leggings, and boots giving a different effect based on the type of item.
+  - gauntlets provide attack speed
+  - chestplates provide a primitive doge function
+  - leggings provide jump height
+  - boots provide movement speed
 - Blocking can be applied to katanas and shields. while on katanas it increases the blockable arrows, on shields it increases their effectiveness.
