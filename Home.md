@@ -1,4 +1,5 @@
-Welcome to the Expanded-Combat wiki!
+Welcome to the Expanded-Combat wiki! \
+This is where you can find the most technical and accurate info on Expanded Combat
 
 ### Material attributes
 these apply to everything made out of the material although in the case of shields the effect is devided and then merged. More information on shields [here](https://github.com/userofbricks/Expanded-Combat/wiki/Shield-progression)
