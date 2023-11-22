@@ -1,5 +1,12 @@
 Welcome to the Expanded-Combat wiki!
 
+### Material attributes
+these apply to everything made out of the material although in the case of shields the effect is devided and then merged. More information [here](https://github.com/userofbricks/Expanded-Combat/wiki/Shield-progression)
+
+- Gold has an added mending bonus making it heal twice as much durability with the same amount of xp - +100% or 2
+- Netherite has a similar bonus but only a tenth as potent - +10% or 0.2
+- Diamond has a negative mending bonus of -5% or -0.1
+
 ### Configurability
 Nearly everything in this mod is configurable. from item damage amounts to crafting type to enchantability.
 
