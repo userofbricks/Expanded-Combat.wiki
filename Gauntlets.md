@@ -1,0 +1,1 @@
+Gauntlets that serve as both armor and an increase in damage. These can be equipped using the Curios Hands slot. They can also be enchanted to provide knock back and/or knock back resistance. However, when holding a weapon of any kind the damage they add gets cut in half.
