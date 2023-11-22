@@ -2,6 +2,22 @@ There are a vast number of weapons in this mod ranging from swords and scythes t
 types have varying strengths and weaknesses that are viewable in the tooltips of the items. There are many attributes to 
 each including damage, range, attack speed, and rate of repair for mending.
 
+### List of Weapons
+Battlestaff \
+Broadsword \
+Claymore \
+Cutlass \
+Dagger \
+Dancers Sword \
+Flail \
+Glaive \
+Great Hammer \
+Katana \
+Mace \
+Scythe \
+Sickle \
+Spear \
+
 ### Unique Weapon Mechanics
 The Scythe has an ability which similarly to arrows you can craft with potions, and it will deal out that potion on hit. \
 The Katana can block a certain number of arrows in a row. this number is normally 2 but that will grow with each level of the blocking enchantment \
