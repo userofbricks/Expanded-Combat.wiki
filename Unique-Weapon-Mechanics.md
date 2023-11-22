@@ -1,3 +1,0 @@
-The Scythe has an ability which similarly to arrows you can craft with potions, and it will deal out that potion on hit. \
-The Katana can block a certain number of arrows in a row. this number is normally 2 but that will grow with each level of the blocking enchantment \
-The Hammer, Broad sword, and claymore can be enchanted with ground slam which causes entities within range to be damaged. The hammer gets an additional 2 levels of ground slam on top of the enchanted amount.
